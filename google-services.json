@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "969382465154",
+    "project_id": "gramasuvidha-b7e0a",
+    "storage_bucket": "gramasuvidha-b7e0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969382465154:android:701a28486a630567a72e9b",
+        "android_client_info": {
+          "package_name": "com.example.aipoweredgrama_suvidhasmartvillageassistance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "969382465154-2taf3br4o400vhpurhb7mgs18l0unp19.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiXmvRlywwbbTn0BsDOhzn5B4PEA9KdtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "969382465154-2taf3br4o400vhpurhb7mgs18l0unp19.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
